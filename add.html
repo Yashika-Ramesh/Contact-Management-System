@@ -1,0 +1,320 @@
+ <!-- <html>
+<body>
+
+<h2>Add Contact</h2>
+
+<form action="add" method="post">
+    ID: <input name="id"><br><br>
+    Name: <input name="name"><br><br>
+    Phone: <input name="phone"><br><br>
+    Email: <input name="email"><br><br>
+    DOB: <input type="date" name="dob"><br><br>
+
+    <button type="submit">Save</button>
+</form>
+
+</body>
+</html>  -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Contact</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #74ebd5, #9face6);
+        }
+
+        .container {
+            width: 380px;
+            background: #fff;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            animation: fadeIn 0.6s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #333;
+            font-size: 24px;
+        }
+
+        .input-group {
+            margin-bottom: 14px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        input {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            outline: none;
+            transition: 0.3s;
+            font-size: 14px;
+        }
+
+        input:focus {
+            border-color: #6c63ff;
+            box-shadow: 0 0 6px rgba(108, 99, 255, 0.3);
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            background: linear-gradient(135deg, #6c63ff, #4a47a3);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.03);
+            box-shadow: 0 6px 15px rgba(108, 99, 255, 0.3);
+        }
+
+        .note {
+            text-align: center;
+            font-size: 12px;
+            margin-top: 10px;
+            color: #888;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Add Contact</h2>
+
+    <form action="add" method="post">
+
+        <div class="input-group">
+            <label>ID</label>
+            <input name="id" type="text" placeholder="Enter ID" required>
+        </div>
+
+        <div class="input-group">
+            <label>Name</label>
+            <input name="name" type="text" placeholder="Enter Name" required>
+        </div>
+
+        <div class="input-group">
+            <label>Phone</label>
+            <input name="phone" type="text" placeholder="Enter Phone Number" required>
+        </div>
+
+        <div class="input-group">
+            <label>Email</label>
+            <input name="email" type="email" placeholder="Enter Email" required>
+        </div>
+
+        <div class="input-group">
+            <label>Date of Birth</label>
+            <input name="dob" type="date" required>
+        </div>
+
+        <button type="submit">Save Contact</button>
+
+    </form>
+
+    <div class="note">All fields are required</div>
+</div>
+
+</body>
+</html>
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Contact</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+    }
+
+    .container {
+      display: flex;
+      width: 700px;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    }
+
+    .left {
+      flex: 1;
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(10px);
+      color: white;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .left h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .left p {
+      font-size: 14px;
+      opacity: 0.9;
+      line-height: 1.5;
+    }
+
+    .right {
+      flex: 1;
+      background: white;
+      padding: 35px;
+    }
+
+    .right h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .input-group {
+      margin-bottom: 15px;
+    }
+
+    .input-group label {
+      font-size: 12px;
+      color: #555;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .input-group input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .input-group input:focus {
+      border-color: #667eea;
+      box-shadow: 0 0 5px rgba(102,126,234,0.4);
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #667eea;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #5a67d8;
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="left">
+    <h1>Contact Manager</h1>
+    <p>
+      Add and store your contacts safely.  
+      Keep your data organized and accessible anytime.
+    </p>
+  </div>
+
+  <div class="right">
+    <h2>Add Contact</h2>
+
+    <form action="add" method="post">
+
+      <div class="input-group">
+        <label>ID</label>
+        <input name="id" type="text">
+      </div>
+
+      <div class="input-group">
+        <label>Name</label>
+        <input name="name" type="text">
+      </div>
+
+      <div class="input-group">
+        <label>Phone</label>
+        <input name="phone" type="text">
+      </div>
+
+      <div class="input-group">
+        <label>Email</label>
+        <input name="email" type="email">
+      </div>
+
+      <div class="input-group">
+        <label>DOB</label>
+        <input name="dob" type="date">
+      </div>
+
+      <button type="submit">Save Contact</button>
+
+    </form>
+  </div>
+
+</div>
+
+</body>
+</html>  -->
