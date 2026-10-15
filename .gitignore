@@ -1,0 +1,12 @@
+
+# IDE files
+.idea/
+.vscode/
+
+# Tomcat runtime files
+logs/
+temp/
+work/
+
+# Environment secrets
+.env

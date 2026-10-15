@@ -5,7 +5,7 @@ public class DBConnection {
         return DriverManager.getConnection(
             "jdbc:postgresql://localhost:5432/contactsdb",
             "postgres",
-            "root"
+            "your_password"
         );
     }
 }
